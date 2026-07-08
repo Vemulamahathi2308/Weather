@@ -1,0 +1,81 @@
+body {
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    height: 100vh;          
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.weather {
+    background: #ffffff;
+    text-align: center;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+    border-radius: 20px;
+    width: 400px;  
+    padding: 30px;  
+    transition: transform 0.3s ease;
+}
+
+.weather:hover {
+    transform: scale(1.01);
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+.weather h2 {
+    font-size: 24px;
+    margin: 15px 0;
+    color: #165c4f;
+    font-weight: bold;
+}
+
+.weather p {
+    font-size: 18px;
+    margin: 6px 0;
+    color: #444;
+    line-height: 1.4;
+}
+
+#cityInput {
+    border: 2px solid #74ebd5;
+    padding: 12px;
+    font-size: 16px;
+    margin: 10px 0;
+    border-radius: 10px;
+    width: 80%;  
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+#cityInput:focus {
+    border-color: #9face6;
+}
+
+#getWeatherBtn {
+    background: #165c4f;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    width: 80%;
+}
+
+#getWeatherBtn:hover {
+    background: #9face6;
+}
